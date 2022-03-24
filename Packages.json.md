@@ -1,14 +1,13 @@
 # Dependencies
-* "@material-ui/core": "^4.12.3",
-> * 
-* "@material-ui/data-grid": "^4.0.0-alpha.37",
-* "@material-ui/icons": "^4.11.2",
-* "next": "^12.1.0",
-* "react": "17.0.1",
-* "react-calendar-heatmap": "^1.8.1",
-* "react-dom": "17.0.1",
-* "react-hook-form": "^6.15.1",
-* "react-icons": "^4.2.0",
-* "react-tooltip": "^4.2.18",
-* "react-transition-group": "^4.4.1",
-* "recharts": "^2.0.9"
+* material-ui/core
+* material-ui/data-grid
+* material-ui/icons
+* next
+* react
+* react-calendar-heatmap
+* react-dom
+* react-hook-form
+* react-icons
+* react-tooltip
+* react-transition-group
+* recharts
