@@ -1,5 +1,12 @@
 <table>
 
+<theader>
+	<tr>
+		<td>Tech stack components</td>
+		<td>Technologies</td>
+	</tr>
+</theader>
+
 <tbody>
 	<tr>
 		<td>Languages</td>
