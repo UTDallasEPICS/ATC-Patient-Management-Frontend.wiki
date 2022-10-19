@@ -4,6 +4,7 @@
 	<tr>
 		<td>Tech stack components</td>
 		<td>Technologies</td>
+                <td> </td>
 	</tr>
 </theader>
 
@@ -22,6 +23,12 @@
                     width="40" 
                     height="40"/>
 		</td>
+                <td rowspan="10">
+                    <img 
+                        width="500" 
+                        alt="Tech Stack Diagram" 
+                        src="https://user-images.githubusercontent.com/52623824/196809428-7ccf4e8c-cae2-4014-8370-7837f460ffa1.png">
+                </td>
 	</tr>
 	<tr>
 		<td>Software/Infrastructure</td>
@@ -122,5 +129,8 @@
                     height="40"/>
 		</td>
 	</tr>
+
+        </td>
+    </tr>
 </tbody>
 </table>
