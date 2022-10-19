@@ -1,1 +1,0 @@
-Initializes packages and the project
