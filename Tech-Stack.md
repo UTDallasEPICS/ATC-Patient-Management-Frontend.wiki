@@ -129,8 +129,5 @@
                     height="40"/>
 		</td>
 	</tr>
-
-        </td>
-    </tr>
 </tbody>
 </table>
