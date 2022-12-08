@@ -5,7 +5,7 @@
 * [Home][home]
 * [Tech Stack][techStack]
 
-[home]: https://github.com/acm-projects/Envoy/wiki
+[home]: https://github.com/UTDallasEPICS/ATC-Patient-Management-Frontend/wiki
 [techStack]: https://github.com/acm-projects/Envoy/wiki/Tech-Stack
 
 # Frontend
