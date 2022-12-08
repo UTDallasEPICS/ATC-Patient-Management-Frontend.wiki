@@ -2,7 +2,7 @@
 
 # General Info
 
-* [Home][home]
+* [Project Overview][home]
 * [Tech Stack][techStack]
 
 [home]: https://github.com/UTDallasEPICS/ATC-Patient-Management-Frontend/wiki
