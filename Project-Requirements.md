@@ -8,7 +8,7 @@
 # User Groups
 
 * Admins
-* Case Managers
+* Board Certified Behavioral Analysts (BCBAs)
 * Technicians
 * Patients 
 
